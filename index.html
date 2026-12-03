@@ -1,223 +1,82 @@
-<!DOCTYPE html>
-<html lang="pt-br">
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portifolio</title>
+    <meta name="theme-color" content="#101827">
+    <meta name="description" content="Portfólio de Richard Portugal, estudante de Ciência da Computação com foco em Dados e Análise de Dados.">
+    <title>Richard Portugal | Portfólio</title>
     <link rel="stylesheet" href="estilos/style.css">
-    <link rel="shortcut icon" href="r-testesite.png" type="favicon/png">
+    <link rel="icon" href="r-testesite.png" type="image/png">
     <script src="https://kit.fontawesome.com/1ce7895884.js" crossorigin="anonymous"></script>
 </head>
 <body>
-    <header>
-        <nav id="menu">
-            <ul>
-                <li><a href="#video" class="link"><i class="fa-solid fa-house"></i></a></li>
-                <li><a href="#skills" class="link"><i class="fa-solid fa-brain"></i></a></li>
-                <li><a href="#formacao" class="link"><i class="fa-solid fa-graduation-cap"></i></a></li>
-                <li><a href="#projetos" class="link"><i class="fa-solid fa-desktop"></i></a></li>
-                <li><a href="#" class="link" id="botao-tema"><i class="fa-solid fa-moon"></i></a></li>
-            </ul>
+    <header class="topbar">
+        <a class="marca" href="#inicio" aria-label="Richard Portugal, início">RP<span>.</span></a>
+        <nav id="menu" aria-label="Navegação principal">
+            <a href="#inicio">Início</a>
+            <a href="#skills">Skills</a>
+            <a href="#formacao">Formação</a>
+            <a href="#projetos">Projetos</a>
+            <button id="botao-tema" type="button" aria-label="Alternar tema" title="Alternar tema"><i class="fa-solid fa-moon" aria-hidden="true"></i></button>
         </nav>
     </header>
 
     <main>
-        <section id="ficha">
-            <img src="imagens/20260402_185230.jpg" alt="Foto do Richard" class="foto">
-            <h1>Richard Portugal</h1>
-            <p>Em formação no curso de Ciência da Computação, com interesse amplo em tecnologia visando a CyberSecurity (Red Team), atualmente atuando como Jovem aprendiz na empresa do Mercado Livre como Prestador de Serviços. </p>
-            <div id="social">
-                <a href="https://www.linkedin.com/in/richard-gabriel-portugal-da-cruz-68a1193a0/" target="_blank" rel="nofollow"><i class="fa-brands fa-linkedin"></i></a>
-                <a href="https://github.com/richard-portugal14" target="_blank" rel="nofollow"><i class="fa-brands fa-github"></i></a>
+        <section id="inicio" class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow"><span></span> PORTFÓLIO · DADOS & TECNOLOGIA</p>
+                <h1>Richard <span>Portugal</span></h1>
+                <p class="intro">Estudante de Ciência da Computação com foco em Dados e Análise de Dados. Desenvolvo minhas habilidades em SQL, Excel, Power BI e Python por meio de projetos práticos e aprendizado contínuo, buscando minha primeira oportunidade de estágio na área de Dados.</p>
+                <div class="social">
+                    <a href="https://www.linkedin.com/in/richard-gabriel-portugal-da-cruz-68a1193a0/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
+                    <a href="https://github.com/richard-portugal14" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+                </div>
+            </div>
+            <div class="portrait-wrap"><img src="imagens/20260402_185230.jpg" alt="Foto de Richard Portugal" class="portrait"></div>
+            <div class="hero-glow" aria-hidden="true"></div>
+        </section>
+
+        <section class="section" id="skills">
+            <div class="section-heading"><p class="eyebrow">CAIXA DE FERRAMENTAS</p><h2>Minhas <span>Skills</span></h2><p>Conhecimentos que venho desenvolvendo na prática.</p></div>
+            <div id="skill-container">
+                <div class="skill item"><div class="info"><span>Python</span><span class="porcent">70%</span></div><div class="barra"><div class="progresso" style="--level:70%"></div></div></div>
+                <div class="skill item"><div class="info"><span>Power BI</span><span class="porcent">75%</span></div><div class="barra"><div class="progresso" style="--level:75%"></div></div></div>
+                <div class="skill item"><div class="info"><span>Pandas</span><span class="porcent">65%</span></div><div class="barra"><div class="progresso" style="--level:65%"></div></div></div>
+                <div class="skill item"><div class="info"><span>NumPy</span><span class="porcent">60%</span></div><div class="barra"><div class="progresso" style="--level:60%"></div></div></div>
+                <div class="skill item"><div class="info"><span>SQL</span><span class="porcent">70%</span></div><div class="barra"><div class="progresso" style="--level:70%"></div></div></div>
+                <div class="skill item"><div class="info"><span>Análise de Dados</span><span class="porcent">70%</span></div><div class="barra"><div class="progresso" style="--level:70%"></div></div></div>
+                <div class="skill item"><div class="info"><span>Inglês</span><span class="porcent">65%</span></div><div class="barra"><div class="progresso" style="--level:65%"></div></div></div>
+                <div class="skill item"><div class="info"><span>Excel</span><span class="porcent">80%</span></div><div class="barra"><div class="progresso" style="--level:80%"></div></div></div>
             </div>
         </section>
-        <section id="detalhes">
-            <article id="video">
-                <h2><i class="fa-solid fa-handshake"></i>Deixe-me Apresentar</h2>
-                <div class="video-container">
-                    <p>Meu nome e Richard Gabriel Portugal da Cruz, estudante de T.I fascinado no mundo da tecnologia, atualmente atuo como jovem aprendiz porem a procura de um Estagio ou uma vaga efetiva CLT, trabalho bem em equipe, tenho uma boa comunicação e sou proativo a achar soluções a problemas desafiadores.</p>
-                    <img src="imagens/images (1).jpg" alt="PC" class="foto">
-                </div>
-            </article> <!-- Fim do Video-->
-            <article id="skills">
-                <h2><i class="fa-solid fa-brain"></i>Minhas Skills</h2>
 
-                <div id="skill-container">
-                    <div class="item">
-                        <div class="info">
-                            <span class="nome">
-                                <i class="fa-solid fa-code"></i> HTML5
-                            </span>
-                            <span class="porcent">
-                                85%
-                            </span>
-                        </div>
-                        <div class="barra">
-                            <div class="progresso" style="width: 85%;">
+        <section class="section" id="formacao">
+            <div class="section-heading"><p class="eyebrow">TRAJETÓRIA</p><h2>Minha <span>Formação</span></h2></div>
+            <div class="education-grid">
+                <article class="education-card"><p class="periodo">2021 — 2023</p><h3>Ensino Médio</h3><p>Escola Estadual</p></article>
+                <article class="education-card"><p class="periodo">2023 — cursando</p><h3>Ciência da Computação</h3><p>Universidade Paulista</p></article>
+            </div>
+        </section>
 
-                            </div>
-                        </div>
+        <section class="section" id="projetos">
+            <div class="section-heading"><p class="eyebrow">FEITO COM CURIOSIDADE</p><h2>Projetos em <span>destaque</span></h2><p>Prática, aprendizado e soluções construídas em código.</p></div>
+            <div id="projeto-container">
+                <article class="project-card featured-project">
+                    <div class="project-gallery">
+                        <img src="imagens/projeto-assistente-01.png" alt="Terminal exibindo o resumo e as principais oportunidades encontradas pelo assistente de estágios" loading="lazy">
+                        <img src="imagens/projeto-assistente-02.png" alt="Terminal com mais oportunidades ranqueadas pelo assistente de estágios" loading="lazy">
                     </div>
-
-                    <div class="item">
-                        <div class="info">
-                            <span class="nome">
-                                <i class="fa-solid fa-code"></i> CSS3
-                            </span>
-                            <span class="porcent">
-                                75%
-                            </span>
-                        </div>
-                        <div class="barra">
-                            <div class="progresso" style="width: 75%;">
-
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="item">
-                        <div class="info">
-                            <span class="nome">
-                                <i class="fa-solid fa-code"></i> JavaScript
-                            </span>
-                            <span class="porcent">
-                                70%
-                            </span>
-                        </div>
-                        <div class="barra">
-                            <div class="progresso" style="width: 70%;">
-
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="item">
-                        <div class="info">
-                            <span class="nome">
-                                <i class="fa-solid fa-code"></i> Power BI
-                            </span>
-                            <span class="porcent">
-                                65%
-                            </span>
-                        </div>
-                        <div class="barra">
-                            <div class="progresso" style="width: 65%;">
-
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="item">
-                        <div class="info">
-                            <span class="nome">
-                                <i class="fa-solid fa-person-burst"></i> Comunicação
-                            </span>
-                            <span class="porcent">
-                                95%
-                            </span>
-                        </div>
-                        <div class="barra">
-                            <div class="progresso" style="width: 95%;">
-
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="item">
-                        <div class="info">
-                            <span class="nome">
-                                <i class="fa-solid fa-person-burst"></i> Trabalho em Equipe
-                            </span>
-                            <span class="porcent">
-                                95%
-                            </span>
-                        </div>
-                        <div class="barra">
-                            <div class="progresso" style="width: 95%;">
-
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </article> <!-- Fim do Skills-->
-            <article id="formacao">
-                <h2><i class="fa-solid fa-graduation-cap"></i>Formação</h2>
-
-                <div id="formacao-container">
-                    <div class="curso">
-                        <p class="periodo">2021 - 2023</p>
-                        <h3 class="instituicao">Escola Estadual</h3>
-                        <p class="titulacao">Ensino Medio</p>
-                    </div>
-
-                    <div class="curso">
-                        <p class="periodo">2023 - Cursando</p>
-                        <h3 class="instituicao">Universidade Paulista</h3>
-                        <p class="titulacao">Ciência da Computação</p>
-                    </div>
-                </div>
-            </article> <!-- Fim do Formaçao-->
-            <article id="projetos">
-                <h2><i class="fa-solid fa-desktop"></i>Projetos</h2>
-                <div id="projeto-container">
-
-                    <div class="projeto">
-                        <a href="https://richard-portugal14.github.io/projeto-poema-rick/" target="_blank"><img src="imagens/Screenshot 2026-07-08 204116.png" alt="Projeto 1" class="foto"></a>
-                        <div class="projeto-info">
-                            <h3 class="titulo">Projeto Poema</h3>
-                            <p>Projeto construido para treinamento de CSS com Poema autoral</p>
-                            <details class="descricao">
-                                <summary>Saiba mais...</summary>
-                                <p>Projeto feito com o intuito de treinar as minha habilidades em CSS com base num poema autoral feito por mim.</p>
-                            </details>
-                        </div>
-                    </div>
-
-                    <div class="projeto">
-                        <a href="https://richard-portugal14.github.io/projeto-android/" target="_blank"><img src="imagens/projeto-03-android.jpg" alt="Projeto 1" class="foto"></a>
-                        <div class="projeto-info">
-                            <h3 class="titulo">Projeto Android</h3>
-                            <p>Projeto construido com intuito de treinar CSS3</p>
-                            <details class="descricao">
-                                <summary>Saiba mais...</summary>
-                                <p>Projeto de site completo feito baseado na historia do robo android com intuito de treinar o Front-End por completo.</p>
-                            </details>
-                        </div>
-                    </div>
-
-                    <div class="projeto">
-                        <a href="https://richard-portugal14.github.io/projeto-rs/" target="_blank"><img src="imagens/Screenshot 2026-07-08 204037.png" alt="Projeto 1" class="foto"></a>
-                        <div class="projeto-info">
-                            <h3 class="titulo">Projeto Celular</h3>
-                            <p>Projeto construido para o treinamento de HTML CSS e JS</p>
-                            <details class="descricao">
-                                <summary>Saiba mais...</summary>
-                                <p>Feito para treinar as proporçoes, botoes e imagens diferentes.</p>
-                            </details>
-                        </div>
-                    </div>
-
-                    <div class="projeto">
-                        <a href="https://richard-portugal14.github.io/projeto-login/" target="_blank"><img src="imagens/Screenshot 2026-07-08 203941.png" alt="Projeto 1" class="foto"></a>
-                        <div class="projeto-info">
-                            <h3 class="titulo">Projeto pagina de Login</h3>
-                            <p>Projeto construido para o treinamento de HTML e CSS</p>
-                            <details class="descricao">
-                                <summary>Saiba mais...</summary>
-                                <p>Projeto feito para treinar o estilo de login com formularios.</p>
-                            </details>
-                        </div>
-                    </div>
-                </div>
-            </article> <!-- Fim do Projetos-->
-
+                    <div class="projeto-info"><p class="project-type">PYTHON · AUTOMAÇÃO</p><h3>Assistente de oportunidades de estágio</h3><p>Projeto desenvolvido em Python para coleta, organização, filtragem e ranqueamento de oportunidades utilizando dados obtidos por API e armazenados em banco SQLite.</p><p class="tech-label">TECNOLOGIAS</p><ul class="tags"><li>Python</li><li>APIs</li><li>SQLite</li><li>Git</li><li>GitHub</li></ul></div>
+                </article>
+                <article class="project-card"><a href="https://richard-portugal14.github.io/projeto-poema-rick/" target="_blank" rel="noopener noreferrer"><img src="imagens/Screenshot 2026-07-08 204116.png" alt="Prévia do projeto de poema" class="project-thumb" loading="lazy"></a><div class="projeto-info"><p class="project-type">HTML · CSS</p><h3>Projeto Poema</h3><p>Poema autoral apresentado em uma página criada para praticar estilos e composição com CSS.</p></div></article>
+                <article class="project-card"><a href="https://richard-portugal14.github.io/projeto-android/" target="_blank" rel="noopener noreferrer"><img src="imagens/projeto-03-android.jpg" alt="Prévia do projeto Android" class="project-thumb" loading="lazy"></a><div class="projeto-info"><p class="project-type">HTML · CSS</p><h3>Projeto Android</h3><p>Site sobre a história do robô Android, desenvolvido para praticar construção de páginas responsivas.</p></div></article>
+                <article class="project-card"><a href="https://richard-portugal14.github.io/projeto-rs/" target="_blank" rel="noopener noreferrer"><img src="imagens/Screenshot 2026-07-08 204037.png" alt="Prévia do projeto para celular" class="project-thumb" loading="lazy"></a><div class="projeto-info"><p class="project-type">HTML · CSS · JS</p><h3>Projeto Celular</h3><p>Experimento de interface para treinar proporções, botões e diferentes imagens.</p></div></article>
+                <article class="project-card"><a href="https://richard-portugal14.github.io/projeto-login/" target="_blank" rel="noopener noreferrer"><img src="imagens/Screenshot 2026-07-08 203941.png" alt="Prévia do projeto de página de login" class="project-thumb" loading="lazy"></a><div class="projeto-info"><p class="project-type">HTML · CSS</p><h3>Página de Login</h3><p>Projeto de interface de login criado para praticar formulários e estilização.</p></div></article>
+            </div>
         </section>
     </main>
-
-    <footer>
-        Portifolio desenvolvido por Rick.
-    </footer>
-
+    <footer>© 2026 Richard Portugal <span>·</span> Feito com dedicação.</footer>
     <script src="scripts/script.js"></script>
 </body>
 </html>
